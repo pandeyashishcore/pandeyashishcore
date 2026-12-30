@@ -1,10 +1,11 @@
-# Ashish Pandey
+# Hey, I'm Ashish 👋
 
-**B.Tech CSE, Marwadi University, Rajkot**  
-Somewhere between physics, code & curiosity.
+> Somewhere between physics, code & curiosity.
 
-Learning **C, Java and Swift**. Interested in college projects, space, physics and AWS cloud.
+B.Tech CSE, Marwadi University, Rajkot
 
-**AWS Community Rajkot** team member. Volunteered at AWS Student Community Day Rajkot 2026.
+Learning C, Java, Swift
 
-[LinkedIn](https://linkedin.com/in/pandeyyashish) · [Instagram](https://instagram.com/pandeyy.ashish)
+AWS Community Rajkot
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pandeyyashish) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pandeyy.ashish) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irealashish@gmail.com)
